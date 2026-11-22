@@ -81,7 +81,6 @@
       display: none !important;
     }
 
-    /* App Shell */
     .app-view {
       display: flex;
       flex-direction: column;
@@ -90,7 +89,6 @@
       overflow: hidden;
     }
 
-    /* Header */
     .topbar {
       display: flex;
       align-items: center;
@@ -160,6 +158,31 @@
       stroke-linejoin: round;
     }
 
+    .sync-spin svg {
+      animation: spinSync 0.9s linear infinite;
+      color: var(--primary);
+    }
+
+    @keyframes spinSync {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .sync-dot {
+      position: absolute;
+      bottom: 7px;
+      right: 7px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--success);
+      border: 1.5px solid var(--surface);
+    }
+
+    .sync-dot.err {
+      background: var(--danger);
+    }
+
     .badge {
       position: absolute;
       top: 5px;
@@ -176,7 +199,6 @@
       place-items: center;
     }
 
-    /* Main Scroll Area */
     .main-scroll {
       flex: 1;
       overflow-y: auto;
@@ -187,7 +209,6 @@
       margin: 0 auto;
     }
 
-    /* Search Bar */
     .search-wrap {
       position: relative;
       margin-bottom: 14px;
@@ -236,7 +257,6 @@
       font-size: 1rem;
     }
 
-    /* Breadcrumbs */
     .breadcrumbs {
       display: flex;
       align-items: center;
@@ -266,7 +286,6 @@
       color: var(--primary);
     }
 
-    /* Hero Study Card (All Cards / Folder Study) */
     .study-banner {
       background: linear-gradient(135deg, #1D4ED8, #2563EB 60%, #3B82F6);
       color: #fff;
@@ -352,7 +371,6 @@
       stroke-linejoin: round;
     }
 
-    /* Section Header */
     .section-head {
       display: flex;
       align-items: center;
@@ -388,7 +406,6 @@
       color: var(--primary);
     }
 
-    /* Folder & Card Grids */
     .grid-list {
       display: grid;
       grid-template-columns: 1fr;
@@ -460,7 +477,6 @@
       margin-top: 2px;
     }
 
-    /* Card Preview List Item */
     .card-list-item {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -522,7 +538,6 @@
       font-weight: 600;
     }
 
-    /* Empty State */
     .empty-box {
       text-align: center;
       padding: 36px 20px;
@@ -544,7 +559,6 @@
       line-height: 1.45;
     }
 
-    /* Floating Action Buttons */
     .fab-bar {
       position: fixed;
       right: 16px;
@@ -579,7 +593,6 @@
       transform: scale(0.95);
     }
 
-    /* Action Menu Popover */
     .menu-sheet-backdrop {
       position: fixed;
       inset: 0;
@@ -638,7 +651,6 @@
       to { transform: translateY(0); opacity: 1; }
     }
 
-    /* ================= STUDY VIEW ================= */
     .study-topbar {
       display: flex;
       align-items: center;
@@ -844,7 +856,6 @@
       flex-shrink: 0;
     }
 
-    /* Auto Side Arrow Buttons for Overflowing Cards */
     .side-nav-arrow {
       position: absolute;
       top: 50%;
@@ -885,7 +896,6 @@
       stroke-linejoin: round;
     }
 
-    /* Summary Finished Card */
     .summary-card {
       width: 100%;
       max-width: 480px;
@@ -933,7 +943,6 @@
       gap: 10px;
     }
 
-    /* ================= MODALS ================= */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -997,7 +1006,6 @@
       flex-shrink: 0;
     }
 
-    /* Editor Specific */
     .side-tabs {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -1057,7 +1065,6 @@
       font-weight: 700;
     }
 
-    /* Sticky Keyboard Formatting Toolbar */
     .format-toolbar {
       display: flex;
       align-items: center;
@@ -1130,7 +1137,6 @@
       place-items: center;
     }
 
-    /* Color Swatches */
     .swatch-row {
       display: flex;
       align-items: center;
@@ -1176,7 +1182,6 @@
       cursor: pointer;
     }
 
-    /* Drawing Pad Modal */
     .draw-shell {
       display: flex;
       flex-direction: column;
@@ -1228,7 +1233,6 @@
       touch-action: none;
     }
 
-    /* Fullscreen Pinch-to-Zoom Lightbox */
     .zoom-overlay {
       position: fixed;
       inset: 0;
@@ -1283,7 +1287,6 @@
       -webkit-user-drag: none;
     }
 
-    /* Settings & Lists */
     .setting-row {
       display: flex;
       align-items: center;
@@ -1303,6 +1306,29 @@
       margin: 0;
       font-size: 0.78rem;
       color: var(--text-muted);
+    }
+
+    .sync-card {
+      padding: 14px;
+      border-radius: 16px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .sync-card h4 {
+      margin: 0;
+      font-size: 0.96rem;
+      color: var(--primary);
+    }
+
+    .sync-card p {
+      margin: 0;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.4;
     }
 
     .text-input {
@@ -1334,7 +1360,6 @@
       border-color: var(--primary);
     }
 
-    /* Toast */
     .toast {
       position: fixed;
       left: 50%;
@@ -1362,7 +1387,6 @@
       transform: translateX(-50%) translateY(0);
     }
 
-    /* Landscape Optimization (OnePlus Nord CE 3 Lite 5G & Wide Screens) */
     @media (min-width: 640px) {
       .grid-list {
         grid-template-columns: repeat(2, 1fr);
@@ -1423,7 +1447,6 @@
 </head>
 <body>
 
-  <!-- ================= HOME / BROWSER VIEW ================= -->
   <div id="homeView" class="app-view">
     <header class="topbar">
       <div class="brand">
@@ -1431,6 +1454,10 @@
         <span>Flippase</span>
       </div>
       <div class="topbar-actions">
+        <button id="syncNowBtn" class="icon-btn" title="Sync Phone & Tablet" aria-label="Sync">
+          <svg viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+          <span id="syncDot" class="sync-dot hidden"></span>
+        </button>
         <button id="themeToggleBtn" class="icon-btn" title="Toggle Light/Dark Mode" aria-label="Toggle theme">
           <svg id="themeIconSun" class="hidden" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
           <svg id="themeIconMoon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -1439,7 +1466,7 @@
           <svg viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6"/><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/></svg>
           <span id="trashBadge" class="badge hidden">0</span>
         </button>
-        <button id="settingsOpenBtn" class="icon-btn" title="Settings & Backup" aria-label="Settings">
+        <button id="settingsOpenBtn" class="icon-btn" title="Settings & Sync" aria-label="Settings">
           <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
         </button>
       </div>
@@ -1463,7 +1490,6 @@
     </div>
   </div>
 
-  <!-- ================= STUDY VIEW ================= -->
   <div id="studyView" class="app-view hidden">
     <header class="study-topbar">
       <button id="studyBackBtn" class="icon-btn" aria-label="Exit study">
@@ -1534,7 +1560,6 @@
     </div>
   </div>
 
-  <!-- ================= CARD EDITOR MODAL ================= -->
   <div id="editorModal" class="modal-backdrop hidden">
     <div class="modal-panel fullscreen-mobile">
       <div class="modal-head">
@@ -1578,7 +1603,6 @@
     </div>
   </div>
 
-  <!-- ================= DRAWING PAD MODAL ================= -->
   <div id="drawModal" class="modal-backdrop hidden">
     <div class="modal-panel fullscreen-mobile">
       <div class="modal-head">
@@ -1608,7 +1632,6 @@
     </div>
   </div>
 
-  <!-- ================= FULLSCREEN IMAGE ZOOM ================= -->
   <div id="zoomOverlay" class="zoom-overlay hidden">
     <div class="zoom-topbar">
       <div class="zoom-controls">
@@ -1623,7 +1646,6 @@
     </div>
   </div>
 
-  <!-- ================= TRASH MODAL ================= -->
   <div id="trashModal" class="modal-backdrop hidden">
     <div class="modal-panel fullscreen-mobile">
       <div class="modal-head">
@@ -1638,14 +1660,25 @@
     </div>
   </div>
 
-  <!-- ================= SETTINGS & BACKUP MODAL ================= -->
   <div id="settingsModal" class="modal-backdrop hidden">
-    <div class="modal-panel">
+    <div class="modal-panel fullscreen-mobile">
       <div class="modal-head">
-        <span class="modal-title">Settings &amp; Backups</span>
+        <span class="modal-title">Settings, Sync &amp; Backups</span>
         <button id="settingsCloseBtn" class="icon-btn" aria-label="Close">✕</button>
       </div>
       <div class="modal-body">
+        <div class="sync-card">
+          <h4>Phone ⇄ Tablet Two-Way Sync (GitHub)</h4>
+          <p id="ghSyncStatus">Not connected yet. Enter your private vault details once on each device.</p>
+          <input id="ghUsernameInput" class="text-input" type="text" placeholder="GitHub Username (e.g. rahul123)">
+          <input id="ghRepoInput" class="text-input" type="text" placeholder="Private Repo Name (e.g. flippase-sync)" value="flippase-sync">
+          <input id="ghTokenInput" class="text-input" type="password" placeholder="Fine-Grained Personal Access Token">
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button id="ghSaveSyncBtn" class="btn-pill btn-primary" style="flex:1;">Save &amp; Sync Now</button>
+            <button id="ghDisconnectBtn" class="btn-pill btn-secondary">Disconnect</button>
+          </div>
+        </div>
+
         <div class="setting-row">
           <div>
             <h4>Appearance</h4>
@@ -1678,14 +1711,13 @@
         <div id="storageInfoBox" class="setting-row">
           <div>
             <h4>Offline Storage</h4>
-            <p id="storageStatusText">Checking phone storage...</p>
+            <p id="storageStatusText">Checking device storage...</p>
           </div>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- ================= MOVE TO MODAL ================= -->
   <div id="moveModal" class="modal-backdrop hidden">
     <div class="modal-panel">
       <div class="modal-head">
@@ -1696,7 +1728,6 @@
     </div>
   </div>
 
-  <!-- ================= STUDY COLOR MODAL ================= -->
   <div id="studyColorModal" class="modal-backdrop hidden">
     <div class="modal-panel" style="max-width: 400px;">
       <div class="modal-head">
@@ -1709,7 +1740,6 @@
     </div>
   </div>
 
-  <!-- ================= ACTION SHEET & DIALOG ================= -->
   <div id="actionSheetBackdrop" class="menu-sheet-backdrop hidden">
     <div class="menu-sheet">
       <div id="actionSheetTitle" class="menu-sheet-title">Options</div>
@@ -1731,12 +1761,10 @@
   </div>
 
   <div id="toast" class="toast"></div>
-
   <script>
     (() => {
       'use strict';
 
-      /* ---------------- Service Worker & Persistence ---------------- */
       if ('serviceWorker' in navigator) {
         navigator.serviceWorker.register('./sw.js').catch(() => {});
       }
@@ -1744,9 +1772,9 @@
         navigator.storage.persist().catch(() => {});
       }
 
-      /* ---------------- Constants & State ---------------- */
       const DB_NAME = 'flippase_db';
       const DB_VERSION = 1;
+      const SYNC_FILE_PATH = 'flippase-data.json';
       const SWATCH_COLORS = [
         { id: 'default', label: 'Default', hex: 'default' },
         { id: '#DBEAFE', label: 'Sky Blue', hex: '#DBEAFE' },
@@ -1763,25 +1791,26 @@
         folders: [],
         cards: [],
         trash: [],
+        tombstones: {},
         settings: {
           theme: 'light',
           sortOrder: 'oldest',
-          lastColor: 'default'
+          lastColor: 'default',
+          ghSync: null
         },
+        syncBusy: false,
+        syncTimer: null,
         currentFolderId: null,
         searchQuery: '',
-        // Study state
         study: {
           active: false,
           title: '',
           folderId: null,
-          includeSubfolders: true,
           cards: [],
           index: 0,
           isFlipped: false,
           isFinished: false
         },
-        // Editor state
         editor: {
           cardId: null,
           folderId: null,
@@ -1792,7 +1821,6 @@
           fromStudy: false,
           savedRange: null
         },
-        // Drawing state
         draw: {
           editMediaIndex: null,
           color: '#0F172A',
@@ -1870,7 +1898,7 @@
         el.textContent = msg;
         el.classList.add('show');
         clearTimeout(toastTimer);
-        toastTimer = setTimeout(() => el.classList.remove('show'), 2300);
+        toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
       }
 
       function escapeHtml(str) {
@@ -1920,6 +1948,26 @@
         const b = parseInt(clean.slice(4, 6), 16);
         const lum = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
         return lum > 0.58 ? '#0F172A' : '#F8FAFC';
+      }
+
+      function encodeBase64Utf8(str) {
+        const bytes = new TextEncoder().encode(str);
+        let binary = '';
+        const chunk = 0x8000;
+        for (let i = 0; i < bytes.length; i += chunk) {
+          binary += String.fromCharCode.apply(null, bytes.subarray(i, i + chunk));
+        }
+        return btoa(binary);
+      }
+
+      function decodeBase64Utf8(b64) {
+        const clean = b64.replace(/\s/g, '');
+        const binary = atob(clean);
+        const bytes = new Uint8Array(binary.length);
+        for (let i = 0; i < binary.length; i++) {
+          bytes[i] = binary.charCodeAt(i);
+        }
+        return new TextDecoder().decode(bytes);
       }
 
       function getFolderById(id) {
@@ -2019,7 +2067,7 @@
         });
       }
 
-      /* ---------------- Theme & Settings ---------------- */
+      /* ---------------- Theme, Settings & Load ---------------- */
       function applyTheme(theme) {
         state.settings.theme = theme;
         document.documentElement.setAttribute('data-theme', theme);
@@ -2034,6 +2082,11 @@
         await dbPut('settings', { key, value });
       }
 
+      async function recordTombstone(prefix, id, ts = Date.now()) {
+        state.tombstones[`${prefix}:${id}`] = ts;
+        await dbPut('settings', { key: 'tombstones', value: state.tombstones });
+      }
+
       async function loadAllData() {
         const [folders, cards, trash, settingsArr] = await Promise.all([
           dbGetAll('folders'),
@@ -2044,10 +2097,286 @@
         state.folders = folders;
         state.cards = cards;
         state.trash = trash;
+        state.tombstones = {};
         for (const s of settingsArr) {
-          state.settings[s.key] = s.value;
+          if (s.key === 'tombstones') {
+            state.tombstones = s.value || {};
+          } else {
+            state.settings[s.key] = s.value;
+          }
         }
         applyTheme(state.settings.theme || 'light');
+        updateSyncUI('idle');
+      }
+
+      /* ---------------- GitHub Two-Way Sync Engine ---------------- */
+      function updateSyncUI(mode, msgText = '') {
+        const btn = $('syncNowBtn');
+        const dot = $('syncDot');
+        const cfg = state.settings.ghSync;
+
+        btn.classList.toggle('sync-spin', mode === 'syncing');
+
+        if (!cfg || !cfg.username || !cfg.repo || !cfg.token) {
+          dot.classList.add('hidden');
+          if ($('ghSyncStatus')) {
+            $('ghSyncStatus').textContent = 'Not connected yet. Enter your private vault details once on each device.';
+          }
+          return;
+        }
+
+        dot.classList.remove('hidden');
+        dot.classList.toggle('err', mode === 'error');
+
+        if ($('ghSyncStatus')) {
+          if (msgText) {
+            $('ghSyncStatus').textContent = msgText;
+          } else if (cfg.lastSyncAt) {
+            $('ghSyncStatus').textContent = `Connected to ${cfg.username}/${cfg.repo} · Last synced ${new Date(cfg.lastSyncAt).toLocaleString()}`;
+          } else {
+            $('ghSyncStatus').textContent = `Connected to ${cfg.username}/${cfg.repo}`;
+          }
+        }
+      }
+
+      function scheduleSync(delayMs = 1500) {
+        const cfg = state.settings.ghSync;
+        if (!cfg || !cfg.username || !cfg.repo || !cfg.token) return;
+        clearTimeout(state.syncTimer);
+        state.syncTimer = setTimeout(() => {
+          if (navigator.onLine) syncWithGitHub(false);
+        }, delayMs);
+      }
+
+      function mergeDatasets(local, remote) {
+        const tombstones = { ...(local.tombstones || {}) };
+        if (remote && remote.tombstones) {
+          for (const [k, v] of Object.entries(remote.tombstones)) {
+            if (!tombstones[k] || v > tombstones[k]) tombstones[k] = v;
+          }
+        }
+
+        const localFolders = new Map((local.folders || []).map((f) => [f.id, f]));
+        const remoteFolders = new Map(((remote && remote.folders) || []).map((f) => [f.id, f]));
+        const allFolderIds = new Set([...localFolders.keys(), ...remoteFolders.keys()]);
+        const mergedFolders = [];
+
+        for (const id of allFolderIds) {
+          const lf = localFolders.get(id);
+          const rf = remoteFolders.get(id);
+          const lt = lf ? (lf.updatedAt || lf.createdAt || 0) : -1;
+          const rt = rf ? (rf.updatedAt || rf.createdAt || 0) : -1;
+          const best = lt >= rt ? lf : rf;
+          const bestTs = Math.max(lt, rt);
+          const delTs = tombstones[`folder:${id}`] || 0;
+          if (best && bestTs > delTs) {
+            mergedFolders.push(best);
+          }
+        }
+
+        const mergedFolderIds = new Set(mergedFolders.map((f) => f.id));
+        mergedFolders.forEach((f) => {
+          if (f.parentId && !mergedFolderIds.has(f.parentId)) f.parentId = null;
+        });
+
+        const localCards = new Map((local.cards || []).map((c) => [c.id, c]));
+        const remoteCards = new Map(((remote && remote.cards) || []).map((c) => [c.id, c]));
+        const localTrash = new Map((local.trash || []).map((t) => [t.id, t]));
+        const remoteTrash = new Map(((remote && remote.trash) || []).map((t) => [t.id, t]));
+        const allCardIds = new Set([
+          ...localCards.keys(), ...remoteCards.keys(),
+          ...localTrash.keys(), ...remoteTrash.keys()
+        ]);
+
+        const mergedCards = [];
+        const mergedTrash = [];
+
+        for (const id of allCardIds) {
+          const lc = localCards.get(id);
+          const rc = remoteCards.get(id);
+          const lct = lc ? (lc.updatedAt || lc.createdAt || 0) : -1;
+          const rct = rc ? (rc.updatedAt || rc.createdAt || 0) : -1;
+          const bestCard = lct >= rct ? lc : rc;
+          const bestCardTs = Math.max(lct, rct);
+
+          const lt = localTrash.get(id);
+          const rt = remoteTrash.get(id);
+          const ltt = lt ? (lt.updatedAt || lt.deletedAt || 0) : -1;
+          const rtt = rt ? (rt.updatedAt || rt.deletedAt || 0) : -1;
+          const bestTrash = ltt >= rtt ? lt : rt;
+          const bestTrashTs = Math.max(ltt, rtt);
+
+          const purgeTs = tombstones[`card:${id}`] || 0;
+
+          if (purgeTs > 0 && purgeTs >= bestCardTs && purgeTs >= bestTrashTs) {
+            continue;
+          } else if (bestTrash && bestTrashTs > bestCardTs) {
+            mergedTrash.push(bestTrash);
+          } else if (bestCard) {
+            const safeCard = { ...bestCard };
+            if (safeCard.folderId && !mergedFolderIds.has(safeCard.folderId)) {
+              safeCard.folderId = null;
+            }
+            mergedCards.push(safeCard);
+          }
+        }
+
+        const sortById = (arr) => arr.sort((a, b) => a.id.localeCompare(b.id));
+        sortById(mergedFolders);
+        sortById(mergedCards);
+        sortById(mergedTrash);
+
+        return { folders: mergedFolders, cards: mergedCards, trash: mergedTrash, tombstones };
+      }
+
+      function canonicalPayload(d) {
+        return JSON.stringify({
+          folders: [...(d.folders || [])].sort((a, b) => a.id.localeCompare(b.id)),
+          cards: [...(d.cards || [])].sort((a, b) => a.id.localeCompare(b.id)),
+          trash: [...(d.trash || [])].sort((a, b) => a.id.localeCompare(b.id)),
+          tombstones: d.tombstones || {}
+        });
+      }
+
+      async function syncWithGitHub(manual = false, retryCount = 0) {
+        const cfg = state.settings.ghSync;
+        if (!cfg || !cfg.username || !cfg.repo || !cfg.token) {
+          if (manual) {
+            showToast('Set up GitHub Sync in Settings first');
+            $('settingsOpenBtn').click();
+          }
+          return false;
+        }
+        if (!navigator.onLine) {
+          if (manual) showToast('You are offline — will sync when online');
+          return false;
+        }
+        if (state.syncBusy) return false;
+
+        state.syncBusy = true;
+        updateSyncUI('syncing', 'Syncing...');
+
+        const owner = encodeURIComponent(cfg.username.trim());
+        const repo = encodeURIComponent(cfg.repo.trim());
+        const baseApi = `https://api.github.com/repos/${owner}/${repo}/contents/${SYNC_FILE_PATH}`;
+        const headers = {
+          'Authorization': `Bearer ${cfg.token.trim()}`,
+          'Accept': 'application/vnd.github+json'
+        };
+
+        try {
+          let remoteSha = null;
+          let remoteData = null;
+
+          const getRes = await fetch(`${baseApi}?t=${Date.now()}`, { headers });
+          if (getRes.status === 401 || getRes.status === 403) {
+            throw new Error('Invalid token or missing Contents permission');
+          }
+          if (getRes.status === 404) {
+            remoteData = null;
+          } else if (!getRes.ok) {
+            throw new Error(`GitHub error (${getRes.status})`);
+          } else {
+            const meta = await getRes.json();
+            remoteSha = meta.sha;
+            let rawText = '';
+            if (meta.content) {
+              rawText = decodeBase64Utf8(meta.content);
+            } else if (meta.sha) {
+              const blobRes = await fetch(`https://api.github.com/repos/${owner}/${repo}/git/blobs/${meta.sha}?t=${Date.now()}`, { headers });
+              if (!blobRes.ok) throw new Error(`Blob fetch failed (${blobRes.status})`);
+              const blob = await blobRes.json();
+              rawText = decodeBase64Utf8(blob.content || '');
+            }
+            if (rawText.trim()) remoteData = JSON.parse(rawText);
+          }
+
+          const localSnapshot = {
+            folders: state.folders,
+            cards: state.cards,
+            trash: state.trash,
+            tombstones: state.tombstones
+          };
+
+          const merged = mergeDatasets(localSnapshot, remoteData);
+          const mergedStr = canonicalPayload(merged);
+          const localChanged = mergedStr !== canonicalPayload(localSnapshot);
+          const remoteChanged = !remoteData || mergedStr !== canonicalPayload(remoteData);
+
+          if (localChanged) {
+            await Promise.all([dbClear('folders'), dbClear('cards'), dbClear('trash')]);
+            for (const f of merged.folders) await dbPut('folders', f);
+            for (const c of merged.cards) await dbPut('cards', c);
+            for (const t of merged.trash) await dbPut('trash', t);
+            state.folders = merged.folders;
+            state.cards = merged.cards;
+            state.trash = merged.trash;
+            state.tombstones = merged.tombstones;
+            await dbPut('settings', { key: 'tombstones', value: merged.tombstones });
+          }
+
+          if (remoteChanged) {
+            const fileObj = {
+              app: 'Flippase',
+              version: 2,
+              updatedAt: Date.now(),
+              folders: merged.folders,
+              cards: merged.cards,
+              trash: merged.trash,
+              tombstones: merged.tombstones
+            };
+            const putBody = {
+              message: `Flippase sync (${new Date().toISOString()})`,
+              content: encodeBase64Utf8(JSON.stringify(fileObj))
+            };
+            if (remoteSha) putBody.sha = remoteSha;
+
+            const putRes = await fetch(baseApi, {
+              method: 'PUT',
+              headers: { ...headers, 'Content-Type': 'application/json' },
+              body: JSON.stringify(putBody)
+            });
+
+            if (putRes.status === 409 && retryCount < 1) {
+              state.syncBusy = false;
+              return await syncWithGitHub(manual, retryCount + 1);
+            }
+            if (!putRes.ok) {
+              throw new Error(`Upload failed (${putRes.status})`);
+            }
+          }
+
+          cfg.lastSyncAt = Date.now();
+          await saveSetting('ghSync', cfg);
+          state.syncBusy = false;
+          updateSyncUI('idle');
+
+          if (localChanged) {
+            if (state.study.active) {
+              const cardMap = new Map(state.cards.map((c) => [c.id, c]));
+              state.study.cards = state.study.cards.map((c) => cardMap.get(c.id)).filter(Boolean);
+              if (!state.study.cards.length) {
+                exitStudyScreen();
+              } else {
+                if (state.study.index >= state.study.cards.length) state.study.index = state.study.cards.length - 1;
+                renderStudyCard();
+              }
+            } else {
+              if (state.currentFolderId && !getFolderById(state.currentFolderId)) {
+                state.currentFolderId = null;
+              }
+              renderHome();
+            }
+          }
+
+          if (manual) showToast('Synced across devices!');
+          return true;
+        } catch (err) {
+          state.syncBusy = false;
+          updateSyncUI('error', `Sync failed: ${err.message}`);
+          if (manual) showToast(`Sync failed: ${err.message}`);
+          return false;
+        }
       }
 
       /* ---------------- Home / Browser Rendering ---------------- */
@@ -2308,54 +2637,33 @@
 
       function openFolderActions(folder) {
         openActionSheet(folder.name, [
-          {
-            label: '▶ Study This Folder',
-            fn: () => startStudy(folder.id, false)
-          },
-          {
-            label: '🔀 Shuffle & Study',
-            fn: () => startStudy(folder.id, true)
-          },
+          { label: '▶ Study This Folder', fn: () => startStudy(folder.id, false) },
+          { label: '🔀 Shuffle & Study', fn: () => startStudy(folder.id, true) },
           {
             label: '✏️ Rename Folder',
             fn: async () => {
               const name = await showDialog({ title: 'Rename Folder', message: 'Enter a new name:', type: 'prompt', defaultValue: folder.name });
               if (name && name.trim()) {
                 folder.name = name.trim();
+                folder.updatedAt = Date.now();
                 await dbPut('folders', folder);
                 renderHome();
                 showToast('Folder renamed');
+                scheduleSync();
               }
             }
           },
-          {
-            label: '📁 Move to...',
-            fn: () => openMoveModal('folder', folder)
-          },
-          {
-            label: '🗑 Delete Folder',
-            danger: true,
-            fn: () => deleteFolderWithConfirm(folder)
-          }
+          { label: '📁 Move to...', fn: () => openMoveModal('folder', folder) },
+          { label: '🗑 Delete Folder', danger: true, fn: () => deleteFolderWithConfirm(folder) }
         ]);
       }
 
       function openCardActions(card) {
         const preview = stripHtml(card.frontHtml).slice(0, 40) || 'Card';
         openActionSheet(preview, [
-          {
-            label: '✏️ Edit Card',
-            fn: () => openEditor(card, false)
-          },
-          {
-            label: '📁 Move to...',
-            fn: () => openMoveModal('card', card)
-          },
-          {
-            label: '🗑 Delete Card',
-            danger: true,
-            fn: () => deleteCardWithConfirm(card)
-          }
+          { label: '✏️ Edit Card', fn: () => openEditor(card, false) },
+          { label: '📁 Move to...', fn: () => openMoveModal('card', card) },
+          { label: '🗑 Delete Card', danger: true, fn: () => deleteCardWithConfirm(card) }
         ]);
       }
 
@@ -2372,6 +2680,7 @@
         });
         if (!ok) return;
 
+        const now = Date.now();
         for (const c of affectedCards) {
           const origFolder = getFolderById(c.folderId);
           const trashItem = {
@@ -2379,13 +2688,15 @@
             card: c,
             originalFolderId: c.folderId,
             originalFolderName: origFolder ? origFolder.name : 'Restored',
-            deletedAt: Date.now()
+            deletedAt: now,
+            updatedAt: now
           };
           await dbPut('trash', trashItem);
           await dbDelete('cards', c.id);
         }
         for (const fid of folderIds) {
           await dbDelete('folders', fid);
+          await recordTombstone('folder', fid, now);
         }
         state.trash = await dbGetAll('trash');
         state.cards = await dbGetAll('cards');
@@ -2393,6 +2704,7 @@
         if (folderIds.includes(state.currentFolderId)) state.currentFolderId = folder.parentId || null;
         renderHome();
         showToast('Moved to Trash');
+        scheduleSync();
       }
 
       async function deleteCardWithConfirm(card) {
@@ -2405,13 +2717,15 @@
           ]
         });
         if (!ok) return;
+        const now = Date.now();
         const origFolder = getFolderById(card.folderId);
         const trashItem = {
           id: card.id,
           card,
           originalFolderId: card.folderId,
           originalFolderName: origFolder ? origFolder.name : 'Restored',
-          deletedAt: Date.now()
+          deletedAt: now,
+          updatedAt: now
         };
         await dbPut('trash', trashItem);
         await dbDelete('cards', card.id);
@@ -2419,6 +2733,7 @@
         state.cards = state.cards.filter((c) => c.id !== card.id);
         renderHome();
         showToast('Card moved to Trash');
+        scheduleSync();
       }
 
       function openMoveModal(type, item) {
@@ -2432,6 +2747,7 @@
         rootBtn.className = 'tree-option';
         rootBtn.textContent = '🏠 Home (Top Level)';
         rootBtn.onclick = async () => {
+          item.updatedAt = Date.now();
           if (type === 'folder') {
             item.parentId = null;
             await dbPut('folders', item);
@@ -2442,6 +2758,7 @@
           $('moveModal').classList.add('hidden');
           renderHome();
           showToast('Moved to Home');
+          scheduleSync();
         };
         body.appendChild(rootBtn);
 
@@ -2456,6 +2773,7 @@
             btn.style.paddingLeft = `${12 + depth * 18}px`;
             btn.textContent = `📁 ${f.name}`;
             btn.onclick = async () => {
+              item.updatedAt = Date.now();
               if (type === 'folder') {
                 item.parentId = f.id;
                 await dbPut('folders', item);
@@ -2466,6 +2784,7 @@
               $('moveModal').classList.add('hidden');
               renderHome();
               showToast(`Moved to ${f.name}`);
+              scheduleSync();
             };
             body.appendChild(btn);
             addTreeNodes(f.id, depth + 1);
@@ -2503,6 +2822,7 @@
             renderTrash();
             renderHome();
             showToast('Card restored');
+            scheduleSync();
           };
           row.querySelector('.purge-one-btn').onclick = async () => {
             const ok = await showDialog({
@@ -2515,20 +2835,23 @@
             });
             if (!ok) return;
             await dbDelete('trash', item.id);
+            await recordTombstone('card', item.id);
             state.trash = state.trash.filter((t) => t.id !== item.id);
             renderTrash();
             updateTrashBadge();
+            scheduleSync();
           };
           body.appendChild(row);
         });
       }
 
       async function restoreTrashItem(item) {
-        const card = { ...item.card };
+        const now = Date.now();
+        const card = { ...item.card, updatedAt: now };
         if (card.folderId && !getFolderById(card.folderId)) {
           let restoredFolder = state.folders.find((f) => !f.parentId && f.name === 'Restored');
           if (!restoredFolder) {
-            restoredFolder = { id: uid(), name: 'Restored', parentId: null, createdAt: Date.now() };
+            restoredFolder = { id: uid(), name: 'Restored', parentId: null, createdAt: now, updatedAt: now };
             await dbPut('folders', restoredFolder);
             state.folders.push(restoredFolder);
           }
@@ -2553,6 +2876,7 @@
         renderTrash();
         renderHome();
         showToast('All cards restored');
+        scheduleSync();
       };
       $('trashEmptyBtn').onclick = async () => {
         if (!state.trash.length) return;
@@ -2565,13 +2889,17 @@
           ]
         });
         if (!ok) return;
+        const now = Date.now();
+        for (const item of state.trash) {
+          await recordTombstone('card', item.id, now);
+        }
         await dbClear('trash');
         state.trash = [];
         renderTrash();
         updateTrashBadge();
         showToast('Trash emptied');
+        scheduleSync();
       };
-
       /* ---------------- Card Editor ---------------- */
       function renderSwatches(container, currentHex, onSelect) {
         container.innerHTML = '';
@@ -2853,6 +3181,7 @@
 
         $('editorModal').classList.add('hidden');
         showToast('Card auto-saved!');
+        scheduleSync();
 
         if (state.editor.fromStudy && state.study.active) {
           const sIdx = state.study.cards.findIndex((c) => c.id === savedCard.id);
@@ -3302,7 +3631,6 @@
         }, 190);
       }
 
-      // Tap to flip + Swipe left/right gesture
       let swipe = { startX: 0, startY: 0, dx: 0, active: false, lockedScroll: false, suppressClick: false };
       const studyCardEl = $('studyCard3d');
       const cardPerspEl = $('cardPerspective');
@@ -3376,14 +3704,16 @@
         const drawStudySwatches = () => {
           renderSwatches($('studySwatches'), card.color || 'default', async (hex) => {
             card.color = hex;
+            card.updatedAt = Date.now();
             await dbPut('cards', card);
             await saveSetting('lastColor', hex);
             const idx = state.cards.findIndex((c) => c.id === card.id);
-            if (idx >= 0) state.cards[idx].color = hex;
+            if (idx >= 0) state.cards[idx] = card;
             applyFaceColor($('cardFrontFace'), hex);
             applyFaceColor($('cardBackFace'), hex);
             drawStudySwatches();
             showToast('Card color saved');
+            scheduleSync();
           });
         };
         drawStudySwatches();
@@ -3412,7 +3742,7 @@
       window.addEventListener('resize', checkOverflowArrows);
       window.addEventListener('orientationchange', () => setTimeout(checkOverflowArrows, 180));
 
-      /* ---------------- Home Controls, Settings & Backup ---------------- */
+      /* ---------------- Home Controls, Settings, Sync UI & Backup ---------------- */
       $('newFolderBtn').onclick = async () => {
         const name = await showDialog({
           title: 'New Folder',
@@ -3421,16 +3751,19 @@
           defaultValue: ''
         });
         if (!name || !name.trim()) return;
+        const now = Date.now();
         const folder = {
           id: uid(),
           name: name.trim(),
           parentId: state.currentFolderId,
-          createdAt: Date.now()
+          createdAt: now,
+          updatedAt: now
         };
         await dbPut('folders', folder);
         state.folders.push(folder);
         renderHome();
         showToast('Folder created');
+        scheduleSync();
       };
 
       $('newCardBtn').onclick = () => openEditor(null, false);
@@ -3456,23 +3789,61 @@
 
       $('themeToggleBtn').onclick = toggleTheme;
       $('settingsThemeBtn').onclick = toggleTheme;
+      $('syncNowBtn').onclick = () => syncWithGitHub(true);
 
       $('settingsOpenBtn').onclick = async () => {
+        const cfg = state.settings.ghSync || {};
+        $('ghUsernameInput').value = cfg.username || '';
+        $('ghRepoInput').value = cfg.repo || 'flippase-sync';
+        $('ghTokenInput').value = cfg.token || '';
+        updateSyncUI(state.syncBusy ? 'syncing' : 'idle');
+
         $('settingsSortBtn').textContent = state.settings.sortOrder === 'oldest' ? 'Oldest First' : 'Newest First';
         if (navigator.storage && navigator.storage.estimate) {
           try {
             const est = await navigator.storage.estimate();
             const usedMB = ((est.usage || 0) / (1024 * 1024)).toFixed(2);
-            $('storageStatusText').textContent = `${state.cards.length} cards · ${usedMB} MB stored offline on phone`;
+            $('storageStatusText').textContent = `${state.cards.length} cards · ${usedMB} MB stored offline on device`;
           } catch {
-            $('storageStatusText').textContent = `${state.cards.length} cards stored offline on phone`;
+            $('storageStatusText').textContent = `${state.cards.length} cards stored offline on device`;
           }
         } else {
-          $('storageStatusText').textContent = `${state.cards.length} cards stored offline on phone`;
+          $('storageStatusText').textContent = `${state.cards.length} cards stored offline on device`;
         }
         $('settingsModal').classList.remove('hidden');
       };
       $('settingsCloseBtn').onclick = () => $('settingsModal').classList.add('hidden');
+
+      $('ghSaveSyncBtn').onclick = async () => {
+        const username = $('ghUsernameInput').value.trim();
+        const repo = $('ghRepoInput').value.trim() || 'flippase-sync';
+        const token = $('ghTokenInput').value.trim();
+        if (!username || !repo || !token) {
+          showToast('Please enter Username, Repo, and Token');
+          return;
+        }
+        const cfg = { username, repo, token, lastSyncAt: state.settings.ghSync?.lastSyncAt || null };
+        await saveSetting('ghSync', cfg);
+        await syncWithGitHub(true);
+      };
+
+      $('ghDisconnectBtn').onclick = async () => {
+        const ok = await showDialog({
+          title: 'Disconnect Sync?',
+          message: 'Your cards will stay safe on this device, and automatic GitHub sync will stop here.',
+          buttons: [
+            { label: 'Cancel', cls: 'btn-secondary', val: false },
+            { label: 'Disconnect', cls: 'btn-danger', val: true }
+          ]
+        });
+        if (!ok) return;
+        await saveSetting('ghSync', null);
+        $('ghUsernameInput').value = '';
+        $('ghRepoInput').value = 'flippase-sync';
+        $('ghTokenInput').value = '';
+        updateSyncUI('idle');
+        showToast('Sync disconnected');
+      };
 
       $('settingsSortBtn').onclick = async () => {
         const next = state.settings.sortOrder === 'oldest' ? 'newest' : 'oldest';
@@ -3484,12 +3855,12 @@
       $('exportBackupBtn').onclick = () => {
         const payload = {
           app: 'Flippase',
-          version: 1,
+          version: 2,
           exportedAt: new Date().toISOString(),
           folders: state.folders,
           cards: state.cards,
           trash: state.trash,
-          settings: state.settings
+          tombstones: state.tombstones
         };
         const blob = new Blob([JSON.stringify(payload)], { type: 'application/json' });
         const url = URL.createObjectURL(blob);
@@ -3533,24 +3904,31 @@
             for (const f of data.folders) await dbPut('folders', f);
             for (const c of data.cards) await dbPut('cards', c);
             for (const t of (data.trash || [])) await dbPut('trash', t);
+            await dbPut('settings', { key: 'tombstones', value: data.tombstones || {} });
           } else {
-            const fIds = new Set(state.folders.map((x) => x.id));
-            const cIds = new Set(state.cards.map((x) => x.id));
-            const tIds = new Set(state.trash.map((x) => x.id));
-            for (const f of data.folders) if (!fIds.has(f.id)) await dbPut('folders', f);
-            for (const c of data.cards) if (!cIds.has(c.id)) await dbPut('cards', c);
-            for (const t of (data.trash || [])) if (!tIds.has(t.id)) await dbPut('trash', t);
+            const merged = mergeDatasets(
+              { folders: state.folders, cards: state.cards, trash: state.trash, tombstones: state.tombstones },
+              data
+            );
+            await Promise.all([dbClear('folders'), dbClear('cards'), dbClear('trash')]);
+            for (const f of merged.folders) await dbPut('folders', f);
+            for (const c of merged.cards) await dbPut('cards', c);
+            for (const t of merged.trash) await dbPut('trash', t);
+            await dbPut('settings', { key: 'tombstones', value: merged.tombstones });
           }
 
           await loadAllData();
           state.currentFolderId = null;
           $('settingsModal').classList.add('hidden');
           renderHome();
-          showToast('Backup restored successfully!');
+          showToast('Backup restored!');
+          scheduleSync();
         } catch {
           showToast('Could not read backup file');
         }
       };
+
+      window.addEventListener('online', () => scheduleSync(800));
 
       /* ---------------- Boot ---------------- */
       (async function init() {
@@ -3558,6 +3936,7 @@
           state.db = await openDB();
           await loadAllData();
           renderHome();
+          scheduleSync(350);
         } catch {
           showToast('Storage failed to initialize');
         }
